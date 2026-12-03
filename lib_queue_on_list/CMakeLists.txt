@@ -1,0 +1,2 @@
+create_project_lib(queue_on_list)
+target_link_libraries(queue_on_list PUBLIC list)

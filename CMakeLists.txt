@@ -13,6 +13,11 @@ add_subdirectory(main)
 add_subdirectory(lib_queue)
 # add_subdirectory(multi_stack)
 add_subdirectory(lib_DoubleLinkedList)
+add_subdirectory(lib_dsu)
+add_subdirectory(lib_list)
+add_subdirectory(lib_queue_on_list)
+add_subdirectory(lib_stack_on_list)
+
 
 option(BTEST "build test?" ON)
 
