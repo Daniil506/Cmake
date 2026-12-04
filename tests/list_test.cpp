@@ -1,10 +1,11 @@
 // Copyright 2026 Daniil506
 
+#include <algorithm>
 #include <gtest/gtest.h>
 #include <stdexcept>
 #include <string>
 
-#include "list.h"
+#include "lib_list/list.h"
 
 TEST(ListTest, EmptyList) {
     List<int> list;

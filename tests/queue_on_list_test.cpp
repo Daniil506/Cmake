@@ -1,9 +1,10 @@
 // Copyright 2026 Daniil506
 
+#include <algorithm>
 #include <gtest/gtest.h>
 #include <stdexcept>
 
-#include "queue_on_list.h"
+#include "lib_queue_on_list/queue_on_list.h"
 
 TEST(ListQueueTest, EmptyQueue) {
     QueueOnList<int> queue;

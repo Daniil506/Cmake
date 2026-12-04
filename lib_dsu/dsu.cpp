@@ -1,4 +1,6 @@
-#include "DSU.h"
+// Copyright 2026 Daniil506
+
+#include "lib_dsu/dsu.h"
 
 DSU::DSU(size_t size) {
     _size = size;

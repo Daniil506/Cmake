@@ -6,7 +6,7 @@
 #include <cstddef>
 #include <stdexcept>
 
-#include "list.h"
+#include "lib_list/list.h"
 
 template <typename T>
 class StackOnList {

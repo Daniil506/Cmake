@@ -1,5 +1,6 @@
 // Copyright 2026 Daniil506
 
+#include <algorithm>
 #include <gtest/gtest.h>
 #include <stdexcept>
 
