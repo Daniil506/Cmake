@@ -3,10 +3,10 @@
 #ifndef LIB_CALCULATOR_PARSER_H_
 #define LIB_CALCULATOR_PARSER_H_
 
+#include <string>
+
 #include "lib_calculator/lexem.h"
 #include "lib_list/list.h"
-
-#include <string>
 
 class Parser {
  public:

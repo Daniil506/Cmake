@@ -1,12 +1,12 @@
 // Copyright 2026 Daniil506
 
-#include "lib_calculator/expression.h"
-
 #include <gtest/gtest.h>
 
 #include <cmath>
 #include <stdexcept>
 #include <string>
+
+#include "lib_calculator/expression.h"
 
 TEST(CalculatorArithmeticTest, UsesOperatorPrecedence) {
     Expression expression("2 + 3 * 4");

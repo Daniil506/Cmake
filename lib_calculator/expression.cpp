@@ -2,8 +2,6 @@
 
 #include "lib_calculator/expression.h"
 
-#include "lib_stack/stack.h"
-
 #include <cmath>
 #include <cstddef>
 #include <sstream>
@@ -11,6 +9,8 @@
 #include <string>
 #include <utility>
 #include <vector>
+
+#include "lib_stack/stack.h"
 
 Expression::Expression() : _source(), _lexems(), _rpn(), _variables(),
                            _variable_set() {}

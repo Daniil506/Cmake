@@ -3,11 +3,11 @@
 #ifndef LIB_CALCULATOR_EXPRESSION_H_
 #define LIB_CALCULATOR_EXPRESSION_H_
 
-#include "lib_calculator/parser.h"
-
 #include <string>
 #include <utility>
 #include <vector>
+
+#include "lib_calculator/parser.h"
 
 class Expression {
     std::string _source;

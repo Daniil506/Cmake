@@ -2,6 +2,8 @@
 
 #include "lib_calculator/lexem.h"
 
+#include <string>
+
 Lexem::Lexem()
     : name(),
       type(Constant),

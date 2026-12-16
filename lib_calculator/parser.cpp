@@ -2,15 +2,15 @@
 
 #include "lib_calculator/parser.h"
 
-#include "lib_calculator/math_functions.h"
-#include "lib_stack/stack.h"
-
 #include <cctype>
 #include <cmath>
 #include <cstddef>
 #include <sstream>
 #include <stdexcept>
 #include <string>
+
+#include "lib_calculator/math_functions.h"
+#include "lib_stack/stack.h"
 
 namespace {
 

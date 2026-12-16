@@ -1,6 +1,8 @@
 // Copyright 2026 Daniil506
+
+#ifdef _WIN32
 #include <windows.h>
-#include "lib_calculator/expression.h"
+#endif
 
 #include <cmath>
 #include <cstddef>
@@ -9,10 +11,11 @@
 #include <string>
 #include <vector>
 
+#include "lib_calculator/expression.h"
+
 namespace {
 
-const char* kDefaultExpression =
-    "x_1 * sin(y + 7) + y * (-abs(x_2 - 17) + 23)";
+const char* kDefaultExpression = "x_1 * sin(y + 7) + y * (-abs(x_2 - 17) + 23)";
 
 bool read_number(const std::string& text, double* value) {
     try {
@@ -86,11 +89,12 @@ void set_variables(Expression* expression) {
 }  // namespace
 
 int main() {
+#ifdef _WIN32
     SetConsoleCP(CP_UTF8);
     SetConsoleOutputCP(CP_UTF8);
+#endif
 
     Expression expression(kDefaultExpression);
-
     bool running = true;
 
     while (running) {
