@@ -17,8 +17,8 @@ add_subdirectory(lib_dsu)
 add_subdirectory(lib_list)
 add_subdirectory(lib_queue_on_list)
 add_subdirectory(lib_stack_on_list)
-
-
+add_subdirectory(lib_calculator)
+add_subdirectory(calculator_app)
 option(BTEST "build test?" ON)
 
 if(BTEST)

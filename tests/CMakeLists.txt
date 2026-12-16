@@ -10,6 +10,7 @@ target_link_libraries(AllTests
     stack_on_list
     queue_on_list
     dsu
+    calculator
 )
 
 add_test(NAME AllTests COMMAND AllTests)
