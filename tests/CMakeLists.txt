@@ -9,6 +9,7 @@ target_link_libraries(AllTests
     DoubleLinkedList
     stack_on_list
     queue_on_list
+    dsu
 )
 
 add_test(NAME AllTests COMMAND AllTests)
