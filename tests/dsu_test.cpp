@@ -2,11 +2,11 @@
 
 #include "lib_dsu/dsu.h"
 
+#include <gtest/gtest.h>
+
 #include <algorithm>
 #include <cstddef>
 #include <stdexcept>
-
-#include <gtest/gtest.h>
 
 TEST(DSUConstructorTest, EveryElementStartsInItsOwnSet) {
     DSU dsu(9);
