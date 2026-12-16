@@ -11,6 +11,7 @@ target_link_libraries(AllTests
     queue_on_list
     dsu
     calculator
+    multi_stack
 )
 
 add_test(NAME AllTests COMMAND AllTests)
