@@ -5,7 +5,9 @@
 #include <stdexcept>
 
 DSU::DSU(std::size_t size)
-    : _parent(new std::size_t[size]), _size(size), _rank(new std::size_t[size]) {
+    : _parent(new std::size_t[size]),
+      _size(size),
+      _rank(new std::size_t[size]) {
     for (std::size_t i = 0; i < _size; i++) {
         _parent[i] = i;
         _rank[i] = 0;
@@ -32,8 +34,7 @@ DSU& DSU::operator=(const DSU& other) {
 
     try {
         new_rank = new std::size_t[other._size];
-    }
-    catch (...) {
+    } catch (...) {
         delete[] new_parent;
         throw;
     }
@@ -84,16 +85,13 @@ void DSU::unite(std::size_t x, std::size_t y) {
 
     if (_rank[root_x] < _rank[root_y]) {
         _parent[root_x] = root_y;
-    }
-    else if (_rank[root_x] > _rank[root_y]) {
+    } else if (_rank[root_x] > _rank[root_y]) {
         _parent[root_y] = root_x;
-    }
-    else {
+    } else {
         if (x < y) {
             _parent[root_y] = root_x;
             _rank[root_x]++;
-        }
-        else {
+        } else {
             _parent[root_x] = root_y;
             _rank[root_y]++;
         }

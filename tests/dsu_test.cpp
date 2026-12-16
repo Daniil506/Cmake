@@ -1,9 +1,12 @@
+// Copyright 2026 Daniil506
+
 #include "lib_dsu/dsu.h"
 
-#include <gtest/gtest.h>
-
+#include <algorithm>
 #include <cstddef>
 #include <stdexcept>
+
+#include <gtest/gtest.h>
 
 TEST(DSUConstructorTest, EveryElementStartsInItsOwnSet) {
     DSU dsu(9);
@@ -46,10 +49,10 @@ TEST(DSUUnionTest, RepeatedUnionDoesNotChangeSet) {
 TEST(DSUUnionTest, KeepsRootOfTreeWithHigherRank) {
     DSU dsu(5);
 
-    dsu.unite(1, 2);  
-    dsu.unite(3, 4);  
-    dsu.unite(1, 3);  
-    dsu.unite(5, 1);  
+    dsu.unite(1, 2);
+    dsu.unite(3, 4);
+    dsu.unite(1, 3);
+    dsu.unite(5, 1);
 
     EXPECT_EQ(dsu.find(1), 1);
     EXPECT_EQ(dsu.find(2), 1);

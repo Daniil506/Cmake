@@ -14,15 +14,11 @@ class DSU {
 
  public:
     explicit DSU(std::size_t size);
-
     DSU(const DSU& other);
-
     DSU& operator=(const DSU& other);
-
     ~DSU();
 
     std::size_t find(std::size_t x);
-
     void unite(std::size_t x, std::size_t y);
 };
 
