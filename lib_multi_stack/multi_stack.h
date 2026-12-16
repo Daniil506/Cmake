@@ -1,7 +1,7 @@
 // Copyright 2026 Daniil506
 
-#ifndef MULTI_STACK_MULTI_STACK_H_
-#define MULTI_STACK_MULTI_STACK_H_
+#ifndef LIB_MULTI_STACK_MULTI_STACK_H_
+#define LIB_MULTI_STACK_MULTI_STACK_H_
 
 #include <cstddef>
 #include <memory>
@@ -208,4 +208,4 @@ bool MultiStack<T>::is_full(std::size_t n) const {
     return _tops[n] == _R[n];
 }
 
-#endif  // MULTI_STACK_MULTI_STACK_H_
+#endif  // LIB_MULTI_STACK_MULTI_STACK_H_
